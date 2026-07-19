@@ -1,4 +1,4 @@
-# Mushroom Dataset - Information Data CArd
+# Mushroom Dataset - Information Data Card
 
 ## About Dataset
 ### Context
