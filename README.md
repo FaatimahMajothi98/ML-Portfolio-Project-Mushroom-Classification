@@ -1,3 +1,6 @@
+<img width="1920" height="768" alt="image" src="https://github.com/user-attachments/assets/987af05a-70d5-4510-abd0-59780e8fb695" />
+
+
 # ML-Portfolio-Project-Mushroom-Classification
 This portfolio project was created for the final module of the [Machine Learning/AI Engineer Career Path](https://www.codecademy.com/enrolled/paths/machine-learning-engineer) on [Codecademy](https://www.codecademy.com/learn).
 
