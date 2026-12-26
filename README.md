@@ -9,8 +9,8 @@ The models built in this project are:
 - Random Forest Classifier
 
 ### Main Contents:
-- Jupyter Notebook (data > Mushroom-Classification-Model.ipynb)
-- Presentation (Mushroom classification Presentation.pptx)
+- Jupyter Notebook ([data](https://github.com/FaatimahMajothi98/ML-Portfolio-Project-Mushroom-Classification/tree/main/data) > [Mushroom-Classification-Model.ipynb](https://github.com/FaatimahMajothi98/ML-Portfolio-Project-Mushroom-Classification/blob/main/data/Mushroom-Classification-Model.ipynb))
+- Presentation ([Mushroom classification Presentation.pptx](https://github.com/FaatimahMajothi98/ML-Portfolio-Project-Mushroom-Classification/blob/main/Mushroom%20classification%20Presentation.pptx))
 
 ### Sources and Credits:
 Data sourced from: Mushroom Classification [Kaggle](https://www.kaggle.com/datasets/uciml/mushroom-classification?resource=download). Credit to: UCI Machine Learning (Owner), Meg Risdal (Admin)
